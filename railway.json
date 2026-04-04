@@ -1,8 +1,10 @@
 {
-  "build": {
-    "builder": "NIXPACKS"
+  "name": "pass-the-nremt",
+  "version": "1.0.0",
+  "scripts": {
+    "start": "serve . -p $PORT"
   },
-  "deploy": {
-    "startCommand": "python3 -m http.server $PORT"
+  "dependencies": {
+    "serve": "^14.0.0"
   }
 }
